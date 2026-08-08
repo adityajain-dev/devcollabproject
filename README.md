@@ -337,7 +337,7 @@ The application manages data related to:
 
 ## Author
 
-**Aditya Chopra**
+**Aditya**
 
 Full Stack Developer | CSE Undergraduate
 
